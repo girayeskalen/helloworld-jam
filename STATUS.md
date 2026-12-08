@@ -815,3 +815,4 @@ Numara kullanıcının etiketidir; içerik Adım 3'teki 4×4 yapının üzerine 
 - Dünya 960×540 çizilip büyütülür. 1920×1080'de pikseller tam 2×2'dir; varsayılan 1280×720 pencerede oran 1,33 olduğundan pikseller eşit boyutta görünmez. Gerekirse `MainGame.pixel_scale = 1` ile tam çözünürlüğe dönülür.
 - Harici görsel, müzik veya font dosyası kullanılmıyor; prosedürel çizim AI yardımıyla yazıldı.
 - F5 çalıştırması bağımsız EXE/web export doğrulaması değildir.
+- 8 Aralık 2026: Git geçmişi ortak yazar satırlarından temizlendi; katılımcı listesi yalnız ekip üyelerini gösterir.
